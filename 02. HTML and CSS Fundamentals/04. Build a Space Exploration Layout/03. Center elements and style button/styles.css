@@ -1,0 +1,24 @@
+/*
+Challenge:
+1. Center the text and button
+2. Style the button according to the design.
+   Use a class to select the button.
+*/
+
+body {
+    font-family: sans-serif;
+    line-height: 40px;
+    color: white;
+    background-image: url("../adi-goldstein-EUsVwEOsblE-unsplash.jpg");
+    background-size: cover;
+    text-align: center;
+}
+
+.button {
+    border: none;
+    background: white;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 0% ;
+}
+

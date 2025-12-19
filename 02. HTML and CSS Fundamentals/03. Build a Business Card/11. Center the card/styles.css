@@ -1,0 +1,25 @@
+body {
+    margin: 20px;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    /*
+    Challenge:
+    Give the card a width of 400px wide and center it.
+    */
+    margin-right: auto;
+    margin-left: auto;
+    width: 400px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
